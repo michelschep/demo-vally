@@ -74,7 +74,8 @@
     .author { padding: 18px clamp(22px, 4vw, 60px) 25px; color: var(--muted); font-size: 15px; }
     @media (max-width: 800px) {
       .grid, .cards { grid-template-columns: 1fr; }
-      .topbar .tag { display: none; }
+      .topbar { flex-wrap: wrap; }
+      .topbar .tag { order: 1; flex-basis: 100%; }
       .slide { padding-top: 18px; }
       .cards { margin-top: 18px; }
     }
@@ -95,8 +96,8 @@
 <body>
 <div class="deck">
   <header class="topbar">
-    <div class="brand"><span class="brand-dot" aria-hidden="true"></span> Vally flight school</div>
-    <div class="tag">A first agent evaluation</div>
+    <div class="brand"><span class="brand-dot" aria-hidden="true"></span> Pluribus</div>
+    <div class="tag">Testing agents and skills with Vally</div>
     <div id="counter" aria-live="polite"></div>
   </header>
   <main>
