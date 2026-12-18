@@ -26,6 +26,8 @@ git clone https://github.com/michelschep/demo-vally.git
 Set-Location demo-vally
 ```
 
+Open `presentation.html` in a browser for the accompanying presentation. Use the arrow keys to navigate.
+
 In the same PowerShell session, allow Vally to reuse your Copilot CLI login:
 
 ```powershell
@@ -46,6 +48,7 @@ Inspect the individual grader results, their evidence, and the final verdict. Va
 ## What is being tested?
 
 - [`skills/issue-priority/SKILL.md`](skills/issue-priority/SKILL.md) contains the triage instructions.
+- [`evals/issue-priority-activation/eval.yaml`](evals/issue-priority-activation/eval.yaml) checks skill activation on its own.
 - [`evals/issue-priority/eval.yaml`](evals/issue-priority/eval.yaml) defines the prompt, rubric, and graders.
 - `skill-invocation` checks the recorded activation. The prompt explicitly names the skill, so this is not a test of automatic skill selection.
 - `prompt` uses a separate LLM judge to assess whether the answer assigns high priority. It checks meaning rather than an exact phrase; it does not check the impact explanation.

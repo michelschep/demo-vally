@@ -1,0 +1,14 @@
+name: issue-priority-skill-is-activated
+description: Check that the agent activates the issue priority skill.
+
+agent_environment:
+  skills:
+    - ../../skills/issue-priority
+
+stimuli:
+  - name: issue-priority-skill-activation
+    prompt: "Use the issue-priority skill to triage this issue: All users cannot sign in to production."
+    graders:
+      - type: skill-invocation
+        config:
+          required: [issue-priority]
