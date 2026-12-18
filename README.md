@@ -26,7 +26,7 @@ git clone https://github.com/michelschep/demo-vally.git
 Set-Location demo-vally
 ```
 
-Open `presentation.html` in a browser for the accompanying presentation. Use the arrow keys to navigate.
+Open `presentation\index.html` in a browser for the accompanying presentation. Use the arrow keys to navigate.
 
 In the same PowerShell session, allow Vally to reuse your Copilot CLI login:
 
