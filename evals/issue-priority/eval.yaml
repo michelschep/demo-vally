@@ -1,0 +1,26 @@
+name: issue-priority-activation-and-response
+description: Check skill activation and the priority of a production login outage.
+
+defaults:
+  judge_model: auto
+
+agent_environment:
+  skills:
+    - ../../skills/issue-priority
+
+stimuli:
+  - name: production-login-outage-priority
+    prompt: "Use the issue-priority skill to triage this issue: All users cannot sign in to production."
+    rubric:
+      - "The answer classifies the issue as high priority."
+    graders:
+      - type: skill-invocation
+        config:
+          required: [issue-priority]
+      - type: prompt
+        config:
+          prompt: "Assess the final answer against the rubric."
+          scoring: binary
+
+scoring:
+  threshold: 1.0
